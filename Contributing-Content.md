@@ -2,6 +2,12 @@ The EthBuilders' **Ethereum Developer Curriculum** is completely hosted on GitHu
 
 To start off, we use a static site generator called [Hugo](https://gohugo.io), which essentially ingests our repository and generates all of the html, css, and js required for our site to function (you can check out the generated files at <https://github.com/EthBuilders/Curriculum/tree/gh-pages>). Contributing content to the website doesn't require knowing about hugo, in fact the only two things you need are some knowledge of markdown and a GitHub account.
 
+> tl;dr
+>
+> To add new content, all you need to do is create a new file or chapter (which is a directory + `_index.md` file) in whichever directory you want, fill in the required front-matter and content and submit the PR.
+>
+> **Note: Only chapters can be made in the root of the `content` directory, otherwise the content won't be rendered on the site. ** 
+
 ## Content Structure
 
 All of the content that gets rendered on the Curriculum website, is found in the `content` directory. This directory is filled with sub-directories (called chapters/sections) and the only files you'll find are markdown files (markdown files have the file extension `.md`). 
@@ -12,21 +18,21 @@ Below is a list of the content directory in a tree-like format using the `tree` 
 content
 ├── _index.md				=> https://ethbuilders.github.io/Curriculum/
 ├── basics
-│   ├── _index.md			=> https://ethbuilders.github.io/Curriculum/basics/
-│   ├── design_patterns.md		=> https://ethbuilders.github.io/Curriculum/basics/design_patterns/
-│   ├── front_end
-│   │   └── _index.md			=> https://ethbuilders.github.io/Curriculum/basics/front_end/
-│   ├── git
-│   │   ├── _index.md			=> https://ethbuilders.github.io/Curriculum/basics/git/
-│   │   └── basics.md			=> https://ethbuilders.github.io/Curriculum/basics/git/basics/
-│   ├── open_source.md			=> https://ethbuilders.github.io/Curriculum/basics/open_source/
-│   └── support.md			=> https://ethbuilders.github.io/Curriculum/basics/support/
+│   ├── _index.md			=> https://ethbuilders.github.io/Curriculum/basics/
+│   ├── design_patterns.md		=> https://ethbuilders.github.io/Curriculum/basics/design_patterns/
+│   ├── front_end
+│   │   └── _index.md			=> https://ethbuilders.github.io/Curriculum/basics/front_end/
+│   ├── git
+│   │   ├── _index.md			=> https://ethbuilders.github.io/Curriculum/basics/git/
+│   │   └── basics.md			=> https://ethbuilders.github.io/Curriculum/basics/git/basics/
+│   ├── open_source.md			=> https://ethbuilders.github.io/Curriculum/basics/open_source/
+│   └── support.md			=> https://ethbuilders.github.io/Curriculum/basics/support/
 ├── finance_and_economics
-│   └── _index.md			=> https://ethbuilders.github.io/Curriculum/finance_and_economics/
+│   └── _index.md			=> https://ethbuilders.github.io/Curriculum/finance_and_economics/
 ├── glossary
-│   └── _index.md			=> https://ethbuilders.github.io/Curriculum/glossary/
+│   └── _index.md			=> https://ethbuilders.github.io/Curriculum/glossary/
 ├── protocols
-│   └── _index.md			=> https://ethbuilders.github.io/Curriculum/protocols/
+│   └── _index.md			=> https://ethbuilders.github.io/Curriculum/protocols/
 └── use_ethereum			=> https://ethbuilders.github.io/Curriculum/use_ethereum/
     └── _index.md
 
@@ -76,3 +82,6 @@ weight: 3  # (required) the position of the page in the left nav-bar relative to
 
 *Content goes here ...*
 ```
+
+
+
