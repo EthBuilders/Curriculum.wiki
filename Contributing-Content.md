@@ -4,8 +4,8 @@ To start off, we use a static site generator called [Hugo](https://gohugo.io), w
 
 > tl;dr
 >
-> To add new content, all you need to do is create a new file or chapter (which is a directory + `_index.md` file) in whichever directory you want, fill in the required front-matter and content and submit the PR.
-> Video Guide to Contributing via GitHub: https://youtu.be/4pKAn6oZTuY
+> To add new content, all you need to do is create a new file or chapter (which is a directory + `_index.md` file) in whichever directory you want, fill in the required front-matter and content and submit the PR.  
+> Video Guide to Contributing via GitHub: https://youtu.be/4pKAn6oZTuY  
 > **Note: Only chapters can be made in the root of the `content` directory, otherwise the content won't be rendered on the site. ** 
 
 ## Content Structure
